@@ -8,5 +8,5 @@ It is possible to test the tool on the following applications such as:
 3. MultihopOscilloscope -> https://github.com/tinyos/tinyos-main/tree/master/apps/MultihopOscilloscope
 4. Blink -> https://github.com/tinyos/tinyos-main/tree/master/apps/Blink
 
-Once you run the RE4TinyOS tool, a menu to open the "Module" and "Configuration" will pop-up.
+Once you run the RE4TinyOS tool, a menu to open the "Module" and "Configuration" will pop-up, a "Module" file usually ends with `C.nc` while the "Configuration" file usually ends with `App.nc`.
 * `Note: it's possible that the RE4TinyOS tool will not be able to read some codes, in this situation some modifications on the "TinyOS Parser" grammar are needed. `
